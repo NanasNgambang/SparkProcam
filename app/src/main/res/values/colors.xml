@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_oled">#FF000000</color>
+    <color name="glass_fill">#99161618</color>
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="accent_amber">#FFFFB800</color>
+    <color name="accent_red">#FFFF3B30</color>
+    <color name="accent_green">#FF4ADE80</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="text_dark">#FF0A0A0C</color>
+    <color name="shutter_ring">#FFFFFFFF</color>
+    <color name="panel_scrim">#E60B0B0D</color>
+</resources>
